@@ -1,0 +1,17 @@
+{
+  "name": "tic-tac-toe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "alchemy deploy --stage prod --yes && wrangler pages deploy public --project-name arshath-tic-tac-toe --branch main"
+  },
+  "devDependencies": {
+    "@alchemy.run/cloudflare": "2.0.0-beta.88",
+    "@effect/platform-bun": "4.2.1",
+    "@effect/platform-node": "4.2.1",
+    "alchemy": "2.0.0-beta.88",
+    "effect": "4.2.1",
+    "wrangler": "^4.177.0"
+  },
+  "packageManager": "bun@1.5.0"
+}
